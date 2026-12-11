@@ -18,7 +18,7 @@ import { getGenres, getProfile, nextStepIds, readerEmail } from './hubApi';
 import type { Profile, Story } from './hubApi';
 
 const editions = {
-  Cinema: { bg: '#101511', ink: '#faf7e8', accent: '#b3d884', panel: '#29362c' },
+  Cinema: { bg: '#101511', ink: '#faf7e8', accent: '#d4f29c', panel: '#29362c' },
   Studio: { bg: '#0a2138', ink: '#f5fbff', accent: '#82e7cc', panel: '#17364d' },
 };
 type Edition = keyof typeof editions;
