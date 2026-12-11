@@ -1,6 +1,3 @@
-import type { ComponentProps } from 'react';
-import type { Ionicons } from '@expo/vector-icons';
-
 import { homeJourney } from '@forbes/config';
 
 export type HomeBuyingPhaseId = 'plan' | 'finance' | 'move' | 'settle';
@@ -16,7 +13,7 @@ export interface HomeBuyingPhaseOption {
   id: HomeBuyingPhaseId;
   title: string;
   subtitle: string;
-  icon: ComponentProps<typeof Ionicons>['name'];
+  icon: 'calculator-outline' | 'cash-outline' | 'bus-outline' | 'color-palette-outline';
   tools: HomeBuyingPhaseTool[];
 }
 

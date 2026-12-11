@@ -1,20 +1,24 @@
 {
   "expo": {
-    "name": "Forbes Social Scroll",
-    "slug": "forbes-social-scroll",
+    "name": "Forbes Hub",
+    "slug": "forbes-hub",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "scheme": "forbes-social-scroll",
     "platforms": [
       "ios",
-      "android"
+      "android",
+      "web"
     ],
     "assetBundlePatterns": [
       "**/*"
     ],
     "ios": {
       "bundleIdentifier": "com.anonymous.forbes-social-scroll"
-    }
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
   }
 }

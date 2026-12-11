@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 2,
+  "catalog": [
+    {
+      "title": "Home",
+      "stories": [
+        {
+          "id": "move",
+          "title": "Moving out of state",
+          "description": "Plan the weeks before your move, from booking movers to the final walkthrough.",
+          "url": "https://www.forbes.com/home-improvement/moving-services/moving-out-of-state-checklist/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "buy",
+          "title": "Buying a home",
+          "description": "Work out how much house fits your budget.",
+          "url": "https://www.forbes.com/advisor/mortgages/how-much-house-can-i-afford/",
+          "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "mortgage",
+          "title": "Your mortgage estimate",
+          "description": "Explore how your term and down payment affect your monthly payment.",
+          "url": "https://www.forbes.com/advisor/mortgages/mortgage-calculator/",
+          "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "sell",
+          "title": "Selling your home",
+          "description": "Selling your home with Forbes.",
+          "url": "https://www.forbes.com/advisor/mortgages/real-estate/how-to-sell-a-house/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "decor",
+          "title": "Interior design ideas",
+          "description": "Interior design ideas with Forbes.",
+          "url": "https://www.forbes.com/home-improvement/interior/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "title": "Credit Cards",
+      "stories": [
+        {
+          "id": "sapphire",
+          "title": "Chase Sapphire Preferred",
+          "description": "Review rewards, fees and everyday earning potential.",
+          "url": "https://www.forbes.com/advisor/credit-cards/reviews/chase-sapphire-preferred/",
+          "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "amex",
+          "title": "American Express Gold",
+          "description": "Explore dining rewards and membership benefits.",
+          "url": "https://www.forbes.com/advisor/credit-cards/reviews/american-express-gold-card/",
+          "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "repay",
+          "title": "Credit card repayment",
+          "description": "Credit card repayment with Forbes.",
+          "url": "https://www.forbes.com/advisor/credit-cards/credit-card-payoff-calculator/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "utilization",
+          "title": "Managing credit utilization",
+          "description": "Managing credit utilization with Forbes.",
+          "url": "https://www.forbes.com/advisor/credit-cards/credit-utilization-ratio/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "offers",
+          "title": "Explore card offers",
+          "description": "Explore card offers with Forbes.",
+          "url": "https://www.forbes.com/advisor/credit-cards/best-credit-cards/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "title": "Travel",
+      "stories": [
+        {
+          "id": "travel",
+          "title": "Travel insurance",
+          "description": "Compare coverage before your next departure.",
+          "url": "https://www.forbes.com/advisor/travel-insurance/best-travel-insurance/",
+          "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    },
+    {
+      "title": "Auto",
+      "stories": [
+        {
+          "id": "car",
+          "title": "Buying a car",
+          "description": "Buying a car with Forbes.",
+          "url": "https://www.forbes.com/advisor/auto-loans/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "insurance",
+          "title": "Compare car insurance",
+          "description": "Compare car insurance with Forbes.",
+          "url": "https://www.forbes.com/advisor/car-insurance/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          "id": "renew",
+          "title": "Review your car insurance renewal",
+          "description": "Review your car insurance renewal with Forbes.",
+          "url": "https://www.forbes.com/advisor/car-insurance/how-to-switch-car-insurance/",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        }
+      ]
+    }
+  ],
+  "users": {
+    "reader@example.com": {
+      "interests": [
+        "Home",
+        "Credit Cards"
+      ],
+      "activity": {
+        "move": {
+          "reading": "in_progress",
+          "interactions": [],
+          "lastSeenAt": 1795633036060,
+          "resumeUrl": "https://www.forbes.com/home-improvement/moving-services/moving-out-of-state-checklist/"
+        },
+        "sapphire": {
+          "reading": "in_progress",
+          "interactions": [],
+          "lastSeenAt": 1795633036059,
+          "resumeUrl": "https://www.forbes.com/advisor/credit-cards/reviews/chase-sapphire-preferred/"
+        },
+        "amex": {
+          "reading": "unread",
+          "interactions": [
+            "interest"
+          ],
+          "lastSeenAt": 1795633036058,
+          "resumeUrl": "https://www.forbes.com/advisor/credit-cards/reviews/american-express-gold-card/"
+        },
+        "buy": {
+          "reading": "unread",
+          "interactions": [
+            "interest"
+          ],
+          "lastSeenAt": 1795633036057,
+          "resumeUrl": "https://www.forbes.com/advisor/mortgages/how-much-house-can-i-afford/"
+        },
+        "mortgage": {
+          "reading": "completed",
+          "interactions": [],
+          "lastSeenAt": 1795633036056,
+          "resumeUrl": "https://www.forbes.com/advisor/mortgages/mortgage-calculator/"
+        },
+        "travel": {
+          "reading": "read",
+          "interactions": [],
+          "lastSeenAt": 1795633036055,
+          "resumeUrl": "https://www.forbes.com/advisor/travel-insurance/best-travel-insurance/"
+        }
+      }
+    },
+    "explorer@example.com": {
+      "interests": [
+        "Travel"
+      ],
+      "activity": {}
+    },
+    "quiet@example.com": {
+      "interests": [],
+      "activity": {
+        "travel": {
+          "reading": "read",
+          "interactions": [],
+          "lastSeenAt": 1795633036055,
+          "resumeUrl": "https://www.forbes.com/advisor/travel-insurance/best-travel-insurance/"
+        }
+      }
+    },
+    "moved@example.com": {
+      "activity": {},
+      "interests": [],
+      "timeline": [
+        {
+          "kind": "milestone",
+          "id": "move",
+          "at": 1795633036054
+        }
+      ]
+    },
+    "insured@example.com": {
+      "activity": {},
+      "interests": [],
+      "timeline": [
+        {
+          "kind": "milestone",
+          "id": "insurance",
+          "at": 1795633036054
+        }
+      ]
+    },
+    "cardholder@example.com": {
+      "activity": {},
+      "interests": [],
+      "timeline": [
+        {
+          "kind": "milestone",
+          "id": "sapphire",
+          "at": 1795633036054
+        }
+      ]
+    },
+    "applicant@example.com": {
+      "activity": {
+        "mortgage": {
+          "reading": "unread",
+          "interactions": [
+            "form_interest"
+          ],
+          "lastSeenAt": 1795633036055,
+          "resumeUrl": "https://www.forbes.com/advisor/mortgages/mortgage-calculator/"
+        }
+      },
+      "interests": [],
+      "timeline": [
+        {
+          "kind": "form_interest",
+          "id": "mortgage",
+          "at": 1795633036054
+        }
+      ]
+    }
+  },
+  "journeys": {
+    "home": {
+      "title": "Your home journey",
+      "next": {
+        "sell": [
+          "buy",
+          "move"
+        ],
+        "buy": [
+          "mortgage",
+          "move"
+        ],
+        "mortgage": [
+          "move"
+        ],
+        "move": [
+          "decor"
+        ],
+        "decor": []
+      }
+    },
+    "auto": {
+      "title": "Your car journey",
+      "next": {
+        "car": [
+          "insurance"
+        ],
+        "insurance": [
+          "renew"
+        ],
+        "renew": []
+      }
+    },
+    "cards": {
+      "title": "Your card journey",
+      "next": {
+        "sapphire": [
+          "repay",
+          "utilization",
+          "offers"
+        ],
+        "amex": [
+          "repay",
+          "utilization",
+          "offers"
+        ],
+        "repay": [],
+        "utilization": [],
+        "offers": []
+      }
+    }
+  },
+  "checkInIntervalMs": 604800000,
+  "journeyWindowDays": 60
+}
