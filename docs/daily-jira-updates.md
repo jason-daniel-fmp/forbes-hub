@@ -10,6 +10,17 @@ time by the Engineering Knowledge Hub's Jira tracker. It:
 3. Checks that the ticket exists, is assigned to you, and has no update for today yet.
 4. Asks a classifier whether the commit subjects fit the ticket, and holds the
    comment back if they do not.
-5. Posts a single comment listing each commit with a link, under your own Jira account.
+5. Drafts a single comment listing each commit with a link, and shows it to you.
+6. Posts it under your own Jira account only after you approve that ticket.
 
-Only commit subjects and the ticket summary are used. Diffs never leave GitHub.
+Only commit subjects, the ticket summary and a short excerpt of its description are
+used. Diffs never leave GitHub.
+
+Forbes Social Hub is the pilot repository. To try it on a branch:
+
+```sh
+npm run tracker -- --login <github login> --through-now                        # draft only
+npm run tracker -- --login <github login> --through-now --approve APPENG-7065 --post
+```
+
+Run these from the Engineering Knowledge Hub repository.
