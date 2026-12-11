@@ -19,7 +19,6 @@ import type { Profile, Story } from './hubApi';
 
 const editions = {
   Cinema: { bg: '#101511', ink: '#faf7e8', accent: '#b3d884', panel: '#29362c' },
-  Journal: { bg: '#faf5e9', ink: '#211d19', accent: '#a23327', panel: '#eee5d5' },
   Studio: { bg: '#0a2138', ink: '#f5fbff', accent: '#82e7cc', panel: '#17364d' },
 };
 type Edition = keyof typeof editions;
@@ -40,8 +39,7 @@ export function HubScreen({ onExplore }: { onExplore?: () => void }) {
   const [lastPage, setLastPage] = useState('');
   const [busy, setBusy] = useState(false);
   const theme = editions[edition];
-  const journal = edition === 'Journal',
-    cinema = edition === 'Cinema';
+  const cinema = edition === 'Cinema';
   const button = (label: string, action: () => void, active = false) => (
     <Pressable
       key={label}
@@ -53,7 +51,7 @@ export function HubScreen({ onExplore }: { onExplore?: () => void }) {
         justifyContent: 'center',
         paddingHorizontal: 14,
         backgroundColor: active ? theme.accent : theme.panel,
-        borderRadius: journal ? 0 : 8,
+        borderRadius: 8,
       }}
     >
       <Text style={{ color: active ? theme.bg : theme.ink, fontWeight: '600' }}>{label}</Text>
@@ -64,8 +62,7 @@ export function HubScreen({ onExplore }: { onExplore?: () => void }) {
       accessibilityRole="header"
       style={{
         color: theme.ink,
-        fontFamily: journal ? serif : undefined,
-        fontWeight: journal ? '500' : '700',
+        fontWeight: '700',
         fontSize: size,
         letterSpacing: -1,
       }}
@@ -222,24 +219,6 @@ export function HubScreen({ onExplore }: { onExplore?: () => void }) {
           </View>
         </Pressable>
       );
-    if (journal)
-      return (
-        <Pressable
-          key={item.id}
-          accessibilityRole="button"
-          onPress={open}
-          style={{ borderTopWidth: 1, borderColor: theme.ink, paddingVertical: 16, gap: 7 }}
-        >
-          {index === 0 ? (
-            <ImageBackground source={{ uri: item.image }} style={{ height: 150 }} />
-          ) : null}
-          {caption(tileLabel(item))}
-          {heading(item.title, index === 0 ? 34 : 22)}
-          <Text style={{ color: theme.ink, fontFamily: serif, fontSize: 16 }}>
-            {item.description}
-          </Text>
-        </Pressable>
-      );
     return (
       <Pressable
         key={item.id}
@@ -266,7 +245,7 @@ export function HubScreen({ onExplore }: { onExplore?: () => void }) {
   }
   return (
     <View style={{ flex: 1, backgroundColor: theme.bg }}>
-      <StatusBar style={journal ? 'dark' : 'light'} />
+      <StatusBar style="light" />
       <ScrollView
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{ padding: 20, gap: 20, paddingBottom: 52 }}
@@ -385,14 +364,7 @@ export function HubScreen({ onExplore }: { onExplore?: () => void }) {
               </>
             ) : (
               <>
-                {heading(
-                  journal
-                    ? 'The Personal Edition'
-                    : cinema
-                      ? 'Continue exploring'
-                      : 'Your activity',
-                  40,
-                )}
+                {heading(cinema ? 'Continue exploring' : 'Your activity', 40)}
                 {prompt && (
                   <Modal transparent animationType="fade" onRequestClose={() => setPrompt(null)}>
                     <View
